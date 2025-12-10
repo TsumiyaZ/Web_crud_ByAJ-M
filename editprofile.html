@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-blue-100 min-h-screen flex flex-col">
+    <nav class="bg-gradient-to-r from-blue-600 to-blue-900 h-14 px-4 flex items-center shadow-xl">
+        <div class="flex justify-between w-full p-7">
+            <!-- ทางซ้าย -->
+            <div class="font-bold text-xl text-white">
+                ระบบสมาชิก
+            </div>
+
+            <!-- ทางขวา -->
+
+            <div class="flex space-x-6">
+                <div class="text-white text-opacity-50"><a href="./index.html">หน้าหลัก</a></div>
+                <div class="text-white text-opacity-50"><a href="./register.html">ลงทะเบียน</a></div>
+                <div class="text-white text-opacity-50"><a href="./่profile.html">โปรไฟล์</a></div>
+                <div class="text-white"><a href="./editprofile.html">แก้ไขข้อมูล</a></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="flex justify-center items-center mt-12 mb-12">
+        <div class="border-2 border-gray-200 overflow-hidden rounded-xl shadow-2xl">
+            <div class="bg-blue-600 h-14 w-[700px] flex items-center pl-4 font-bold text-white text-xl">
+                แก้ไขข้อมูลสมาชิก
+            </div>
+
+
+            <div class="p-6 bg-white">
+                <!-- รูปภาพโปรไฟล์ -->
+                <div class="flex flex-col">
+                    <div class="flex justify-center flex-col items-center gap-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4aBhloyMLx5qA6G6wSEi0s9AvDu1r7utrbQ&s"
+                            alt="" class="w-32 h-32 object-cover border-2 border-gray-400 rounded-full">
+                        <label for="profile">เปลี่ยนรูปภาพโปรไฟล์ <span class="text-red-900">*</span></label>
+                    </div>
+
+                    <input type="file" class="my-3">
+                </div>
+
+                <!-- ชื่อ -->
+
+                <div class="flex flex-col">
+                    <label for="firstName">ชื่อ <span class="text-red-900">*</span></label>
+                    <input type="text" class="border-2 border-gray-200 rounded my-2 h-8 px-3" value="วัชรกร">
+                </div>
+
+                <!-- นามสกุล -->
+
+                <div class="flex flex-col">
+                    <label for="lastName">นามสกุล <span class="text-red-900">*</span></label>
+                    <input type="text" class="border-2 border-gray-200 rounded my-2 h-8 px-3" value="ชาติศรี">
+                </div>
+
+                <!-- อีเมล -->
+
+                <div class="flex flex-col">
+                    <label for="email">อีเมล <span class="text-red-900">*</span></label>
+                    <input type="email" class="border-2 border-gray-200 rounded my-2 h-8 px-3" value="HelloWorld@gmail.com">
+                </div>
+
+                <!-- เบอร์โทรศัพท์ -->
+
+                <div class="flex flex-col">
+                    <label for="tel">เบอร์โทรศัพท์ <span class="text-red-900">*</span></label>
+                    <input type="tel" class="border-2 border-gray-200 rounded my-2 h-8 px-3" value="062-XXX-XXXX">
+                </div>
+
+                <!-- วันเกิด -->
+
+                <div class="flex flex-col">
+                    <label for="date">วันเกิด <span class="text-red-900">*</span></label>
+                    <input type="text" lang="th" class="border-2 border-gray-200 rounded my-2 h-8 px-3" value="8/6/2025">
+                </div>
+
+                <!-- เพศ -->
+
+                <div class="flex flex-col">
+                    <label for="gender">เพศ <span class="text-red-900">*</span></label>
+                    <select name="" id="gender" class="border-2 border-gray-200 rounded my-2 h-8">
+                        <option>เลือกเพศ</option>
+                        <option>ชาย</option>
+                        <option>หญิง</option>
+                        <option>ไม่ระบุ</option>
+                        <option>อื่นๆ</option>
+                    </select>
+                </div>
+
+                <!-- ที่อยู่ -->
+
+                <div class="flex flex-col">
+                    <label for="">ที่อยู่ <span class="text-red-900">*</span></label>
+                    <textarea name="address" id="address" class="border-2 border-gray-200 h-24 rounded my-2 px-3 py-2"></textarea>
+                
+                </div>
+
+                <!-- รหัสผ่านผ่านปัจจุบัน -->
+
+                <div class="flex flex-col">
+                    <label for="">รหัสผ่านผ่านปัจจุบัน (ถ้าต้องการเปลี่ยนรหัสผ่าน)</label>
+                    <input type="password" class="border-2 border-gray-200 rounded my-2 h-8 px-3"
+                        placeholder="กรอกรหัสผ่านปัจจุบัน">
+                </div>
+
+                <!-- รหัสผ่านใหม่ -->
+
+                <div class="flex flex-col">
+                    <label for="">รหัสผ่านใหม่ <span class="text-red-900">*</span></label>
+                    <input type="password" class="border-2 border-gray-200 rounded my-2 h-8 px-3"
+                        placeholder="กรอกรหัสผ่านใหม่ (อย่างน้อย 8 ตัวอักษร)">
+                </div>
+
+                <!-- ยืนยันรหัสผ่านใหม่ -->
+
+                <div class="flex flex-col">
+                    <label for="">ยืนยันรหัสผ่านใหม่ <span class="text-red-900">*</span></label>
+                    <input type="password" class="border-2 border-gray-200 rounded my-2 h-8 px-3"
+                        placeholder="ยืนยันรหัสผ่านใหม่">
+                </div>
+
+                <div>
+                    <div class="flex gap-4 justify-end">
+                        <a href="./index.html"><button class="bg-gray-500 w-20 h-8 rounded text-white mt-5">ยกเลิก</button></a>
+                        <a href="#"><button class="bg-blue-500 w-24 h-8 rounded text-white mt-5">บันทึกข้อมูล</button></a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+    <footer class="mt-auto">
+        <div class="p-3 bg-gray-800 text-white flex justify-center items-center font-bold" style="height: 70px;">
+            © 2024 ระบบสมาชิก. สงวนลิขสิทธิ๋.
+        </div>
+    </footer>
+</body>
+
+</html>

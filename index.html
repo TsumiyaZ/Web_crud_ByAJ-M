@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>index</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-blue-100 min-h-screen flex flex-col">
+    <nav class="bg-gradient-to-r from-blue-600 to-blue-900 h-14 px-4 flex items-center shadow-xl">
+        <div class="flex justify-between w-full p-7">
+            <!-- ทางซ้าย -->
+            <div class="font-bold text-xl text-white">
+                ระบบสมาชิก
+            </div>
+
+            <!-- ทางขวา -->
+
+            <div class="flex space-x-6">
+                <div class="text-white"><a href="./index.html">หน้าหลัก</a></div>
+                <div class="text-white text-opacity-50"><a href="./register.html">ลงทะเบียน</a></div>
+                <div class="text-white text-opacity-50"><a href="./่profile.html">โปรไฟล์</a></div>
+                <div class="text-white text-opacity-50"><a href="./editprofile.html">แก้ไขข้อมูล</a></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="flex justify-center mt-12">
+        <div class="border-1 border-gray-300 rounded-2xl shadow-xl overflow-hidden">
+            <div class="bg-blue-600 h-14 flex items-center justify-center font-bold text-white text-2xl">
+                ยินดีต้อนรับสู่ระบบสมาชิก
+            </div>
+            <div class="p-6 bg-white">
+                <div class="grid grid-cols-3">
+                    <div class="flex flex-col justify-center items-center border-2 border-gray-300 rounded p-4 m-5">
+                        <h1 class="font-bold text-xl">ลงทะเบียนสมาชิก</h1>
+                        <span class="text-black text-opacity-60">สมัครสมาชิกใหม่เพื่อใช้งานระบบ<br></span>
+                        <a href="./Register.html"><button class="bg-blue-500 w-24 h-8 rounded-md mt-4 text-white">ลงทะเบียน</button></a>
+                    </div>
+                    <div class="flex flex-col justify-center items-center border-2 border-gray-300 rounded p-4 m-5">
+                        <h1 class="font-bold text-xl">ดูโปรไฟล์</h1>
+                        <span class="text-black text-opacity-60">ดูข้อมูลโปรไฟล์ของคุณ<br></span>
+                        <a href="./่profile.html"><button class="bg-blue-500 w-24 h-8 rounded-md mt-4 text-white">ดูโปรไฟล์</button></a>
+                    </div>
+                    <div class="flex flex-col justify-center items-center border-2 border-gray-300 rounded p-4 m-5">
+                        <h1 class="font-bold text-xl">เเก้ไขข้อมูล</h1>
+                        <span class="text-black text-opacity-60">เเก้ไขข้อมูลส่วนตัวของคุณ<br></span>
+                        <a href="./editprofile.html"><button class="bg-blue-500 w-24 h-8 rounded-md mt-4 text-white">เเก้ไขข้อมูล</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="mt-auto">
+        <div class="p-3 bg-gray-800 text-white flex justify-center items-center font-bold" style="height: 70px;">
+            © 2024 ระบบสมาชิก. สงวนลิขสิทธิ๋.
+        </div>
+    </footer>
+</body>
+
+</html>
